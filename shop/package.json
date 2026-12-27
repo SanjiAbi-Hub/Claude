@@ -1,0 +1,23 @@
+{
+  "name": "ezy-shop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "admin": "node scripts/admin.js",
+    "test": "node --test --test-reporter=spec test/*.test.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "multer": "^2.5.0",
+    "nodemailer": "^11.4.1",
+    "qrcode-terminal": "^0.12.0",
+    "sharp": "^0.35.6",
+    "stripe": "^23.4.0"
+  }
+}
